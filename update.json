@@ -4,7 +4,7 @@
   "asset_name": "booster.exe",
   "download_url": "https://raw.githubusercontent.com/elvoradev/booster-update/main/booster.exe",
   "release_page_url": "https://github.com/elvoradev/booster-update",
-  "sha256": "81FEAB10CDE53DCBD6CA90082A51661293010BBAB52A3F9CB4B0F2FB1FF00C74",
+  "sha256": "868BDA6F05A2C5B6F0D5283E961464325736FD615D455E529B6A4F1F2D97C7F9",
   "verify_sha256": false,
-  "release_notes": "Elvora Booster v3.1.0 - New simple main screen with real Windows performance tweaks, official logo and icon, tweak history, full restore, system tray, and automatic Discord Rich Presence."
+  "release_notes": "Elvora Booster v3.2.0 - New simple main screen with real Windows performance tweaks (1 ms timer, no power throttling, I/O and memory priority, performance cores, RAM lock, fullscreen optimizations off), Advanced mode, tweak history, full restore, system tray and Discord Rich Presence."
 }
