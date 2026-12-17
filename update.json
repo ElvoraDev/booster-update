@@ -1,10 +1,10 @@
 {
-  "version": "v3.2.0",
-  "title": "Elvora Booster v3.2.0",
+  "version": "v3.2.1",
+  "title": "Elvora Booster v3.2.1",
   "asset_name": "booster.exe",
   "download_url": "https://raw.githubusercontent.com/elvoradev/booster-update/main/booster.exe",
   "release_page_url": "https://github.com/elvoradev/booster-update",
-  "sha256": "677769A81825890D3C98B971EC7F3B67F1D4BFCE3F74886FB01F4DC6DD1E9289",
+  "sha256": "B09134B5F3EE6E3E7F25F69E9615665392EC3BEB3C5B71DF9D125D77AB880CBE",
   "verify_sha256": false,
-  "release_notes": "Elvora Booster v3.2.0 - New simple main screen with real Windows performance tweaks (1 ms timer, no power throttling, I/O and memory priority, performance cores, RAM lock, fullscreen optimizations off), Advanced mode, tweak history, full restore, system tray and Discord Rich Presence."
+  "release_notes": "Elvora Booster v3.2.1 - Fixed Google login / Play Store issues by keeping Google account auto-sync enabled during Sync Optimizer, protecting Google Play Services/Store/GSF from hibernate/disable/uninstall actions, and adding a one-click Re-enable Google Services button in Advanced Boost."
 }
