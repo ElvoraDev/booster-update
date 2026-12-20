@@ -1,10 +1,10 @@
 {
-  "version": "v4.0.0",
-  "title": "Elvora Booster v4.0.0",
+  "version": "v4.1.0",
+  "title": "Elvora Booster v4.1.0",
   "asset_name": "booster.exe",
   "download_url": "https://raw.githubusercontent.com/elvoradev/booster-update/main/booster.exe",
   "release_page_url": "https://github.com/elvoradev/booster-update",
-  "sha256": "30B6CD3112C66580800494CDF51CDDEF96F673B9B7BB3DEF8EEC8C6A25E414B8",
+  "sha256": "595D3E0D622E7A0215352533E590A5FA46BD3038742AE85870FF1951A087AFD3",
   "verify_sha256": false,
-  "release_notes": "Elvora Booster v4.0.0 — Major Monochrome Black & White Release! Added Open Emulator via Booster (cleans cache/junk & launches as Admin), Free Fire Aim Precision Analyzer (reads active BlueStacks/MSI X & Y sensitivity and suggests optimal Android DPI), dedicated Bug Fixes tab (Google Login, Recent Windows, Black Screen), PC-to-Android Translation Priority & Anti-Freeze Frame Pacing, interactive 5-step guided tutorial, custom sound effects with Mute toggle in Settings, and a one-time v4.0.0 welcome screen."
+  "release_notes": "Elvora Booster v4.1.0 — Send your feedbacks now! Added Circular Quick Boost Ring with live step checklist & auto game launch, Golden Neon Premium Request (1d / 3d / 1 week), Send Feedback with automatic Thank You confirmation in Settings, and Admin Console Notifications Center."
 }
