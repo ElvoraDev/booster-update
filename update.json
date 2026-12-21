@@ -1,10 +1,10 @@
 {
-  "version": "v4.1.0",
-  "title": "Elvora Booster v4.1.0",
+  "version": "v4.1.1",
+  "title": "Elvora Booster v4.1.1",
   "asset_name": "booster.exe",
   "download_url": "https://raw.githubusercontent.com/elvoradev/booster-update/main/booster.exe",
   "release_page_url": "https://github.com/elvoradev/booster-update",
-  "sha256": "595D3E0D622E7A0215352533E590A5FA46BD3038742AE85870FF1951A087AFD3",
+  "sha256": "C28F90D061AA20EE6087E097F929E03817DF32F196E9FA682AF57101EC268076",
   "verify_sha256": false,
-  "release_notes": "Elvora Booster v4.1.0 — Send your feedbacks now! Added Circular Quick Boost Ring with live step checklist & auto game launch, Golden Neon Premium Request (1d / 3d / 1 week), Send Feedback with automatic Thank You confirmation in Settings, and Admin Console Notifications Center."
+  "release_notes": "Elvora Booster v4.1.1 — Unlocked Advanced Boost for all users, added Multi-Instance Scanner & Selector in Free Fire Aim Precision, and added Developer Mode with separate Dev update channel."
 }
