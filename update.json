@@ -1,10 +1,10 @@
 {
-  "version": "v5.0.0",
-  "title": "Elvora Booster v5.0.0",
+  "version": "v5.0.1",
+  "title": "Elvora Booster v5.0.1",
   "asset_name": "booster.exe",
   "download_url": "https://raw.githubusercontent.com/elvoradev/booster-update/main/booster.exe",
   "release_page_url": "https://github.com/elvoradev/booster-update",
-  "sha256": "F6FE510FAA0E258DA2295928B0BAA23D39ECFF98E5128B9B0CCA6D1B44A368B4",
+  "sha256": "0C3171188D6309B53617FECD3AB3E8FC5DB12437ADE206AA13BD9A6B204A709B",
   "verify_sha256": false,
-  "release_notes": "Elvora Booster v5.0.0 — Major Release! Added the full 13-module Elvora PC Optimizer Suite for Premium & Developer users (Dashboard with circular Start Cleaning ring, Quick Boost, Junk Cleaner, RAM Optimizer, Gaming Optimizer, Startup Manager, Windows Optimizer, Disk Optimizer, Process Manager, Driver & System Info, Privacy Optimizer, Backup & Restore, Settings), plus glowing glassy DEV (red) / PREMIUM (gold) / STANDARD (green) tier badges next to your name on the Home screen."
+  "release_notes": "Elvora Booster v5.0.1 — Added the Elvora Download Center in the main Hub top bar to download & launch Elvora Screen Recorder (elvoradev/recorder-update) directly, plus PC Optimizer 16 GB RAM display fix, live RAM usage graph in Process Manager, and Clear Cached / Standby RAM."
 }
