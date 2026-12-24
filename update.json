@@ -1,10 +1,10 @@
 {
-  "version": "v5.0.1",
-  "title": "Elvora Booster v5.0.1",
+  "version": "v5.0.2",
+  "title": "Elvora Booster v5.0.2",
   "asset_name": "booster.exe",
   "download_url": "https://raw.githubusercontent.com/elvoradev/booster-update/main/booster.exe",
   "release_page_url": "https://github.com/elvoradev/booster-update",
-  "sha256": "0C3171188D6309B53617FECD3AB3E8FC5DB12437ADE206AA13BD9A6B204A709B",
+  "sha256": "C6E277BDE185CE647C020F986A1608DB75CBE7B85237C07F9A61034262314B77",
   "verify_sha256": false,
-  "release_notes": "Elvora Booster v5.0.1 — Added the Elvora Download Center in the main Hub top bar to download & launch Elvora Screen Recorder (elvoradev/recorder-update) directly, plus PC Optimizer 16 GB RAM display fix, live RAM usage graph in Process Manager, and Clear Cached / Standby RAM."
+  "release_notes": "Elvora Booster v5.0.2 — New Dark Neumorphism UI with soft extruded cards, buttons & smooth window animations, removed Download Center and Premium locks (PC Optimizer unlocked for everyone), added the first-time Safety & Fair-Play Agreement, and introduced the new plain-English FPS Checkup tab (safe, zero injection, requires running emulator, before/after results with Undo)."
 }
