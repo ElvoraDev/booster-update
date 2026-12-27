@@ -1,10 +1,10 @@
 {
-  "version": "v5.0.2",
-  "title": "Elvora Booster v5.0.2",
-  "asset_name": "booster.exe",
-  "download_url": "https://raw.githubusercontent.com/elvoradev/booster-update/main/booster.exe",
+  "version": "v5.0.3",
+  "title": "Crisp v5.0.3",
+  "asset_name": "CrispBooster.exe",
+  "download_url": "https://raw.githubusercontent.com/elvoradev/booster-update/main/CrispBooster.exe",
   "release_page_url": "https://github.com/elvoradev/booster-update",
-  "sha256": "C6E277BDE185CE647C020F986A1608DB75CBE7B85237C07F9A61034262314B77",
+  "sha256": "956233B74359CD4ADB94BE4FF67FDED3B4C5BB86C93E059D5FF158B932938940",
   "verify_sha256": false,
-  "release_notes": "Elvora Booster v5.0.2 — New Dark Neumorphism UI with soft extruded cards, buttons & smooth window animations, removed Download Center and Premium locks (PC Optimizer unlocked for everyone), added the first-time Safety & Fair-Play Agreement, and introduced the new plain-English FPS Checkup tab (safe, zero injection, requires running emulator, before/after results with Undo)."
+  "release_notes": "Crisp v5.0.3 — Rebranded to Crisp with a brand-new geometric crosshair logo & icon, ultra-fast 1.8 MB compact 5-tab interface (Quick Boost, Advanced Boost, Aim Precision, Premium Aim Stability Pack, and Dev Anti-Shake Lab), Android OS V-Sync (ADB) toggle, automatic silent emulator reset on close, live Dev/Premium approval check, and crisp blur-free UI."
 }
