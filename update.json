@@ -4,7 +4,7 @@
   "asset_name": "CrispBooster.exe",
   "download_url": "https://raw.githubusercontent.com/elvoradev/booster-update/main/CrispBooster.exe",
   "release_page_url": "https://github.com/elvoradev/booster-update",
-  "sha256": "4EEF1435585F359D65A204DA85FEA6AF1729A4E54D0670D7633281EAF02FE8E0",
+  "sha256": "BEA143D4E5A43D114602DA65330BF2ED2C95F69B075ED70E91157D653380D515",
   "verify_sha256": false,
   "release_notes": "Crisp v5.0.5 — Custom wallpapers (4 built-in wallpapers + Premium custom wallpaper uploader in Settings), custom PNG sidebar & settings icons, custom Crisp gaming mouse cursor, locked 940x640 compact window, and user-selectable Windows pointer speed lock (1-20) in Dev tab."
 }
