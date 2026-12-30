@@ -1,10 +1,10 @@
 {
-  "version": "v5.0.5",
-  "title": "Crisp v5.0.5",
+  "version": "v5.0.6",
+  "title": "Crisp v5.0.6",
   "asset_name": "CrispBooster.exe",
   "download_url": "https://raw.githubusercontent.com/elvoradev/booster-update/main/CrispBooster.exe",
   "release_page_url": "https://github.com/elvoradev/booster-update",
-  "sha256": "BEA143D4E5A43D114602DA65330BF2ED2C95F69B075ED70E91157D653380D515",
+  "sha256": "E16FA51D1456E55F6A54F5B2DD8B9C7AF97C2A3134D556CA5FD49D04B2039378",
   "verify_sha256": false,
-  "release_notes": "Crisp v5.0.5 — Custom wallpapers (4 built-in wallpapers + Premium custom wallpaper uploader in Settings), custom PNG sidebar & settings icons, custom Crisp gaming mouse cursor, locked 940x640 compact window, and user-selectable Windows pointer speed lock (1-20) in Dev tab."
+  "release_notes": "Crisp v5.0.6 — Added Mouse Settings (Mouse & Polling, Curve Lab, and Saved Profiles with High/Balanced/Low auto-calculated Raw Accel profiles), synced Android DPI from Aim Precision with editable Emulator DPI, Restore to Default Windows mouse settings, and fixed Raw Accel v1.7 JSON schema & Linear mode (classic exponent 2.0)."
 }
